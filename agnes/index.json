@@ -428,6 +428,17 @@
       "aprobado_en": "2026-11-28T17:57:54-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261129-113423_macaw",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261129-113423_macaw_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261129-113423_macaw_en.mp4",
+      "speciesES": "Guacamayo",
+      "speciesEN": "Macaw",
+      "category": "Ave",
+      "aprobado_en": "2026-11-29T11:46:18-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
