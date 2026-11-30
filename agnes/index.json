@@ -461,6 +461,17 @@
       "aprobado_en": "2026-11-29T23:26:38-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261130-131906_lovebird",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261130-131906_lovebird_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261130-131906_lovebird_en.mp4",
+      "speciesES": "Agapornis",
+      "speciesEN": "Lovebird",
+      "category": "Ave",
+      "aprobado_en": "2026-11-30T18:48:26-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
