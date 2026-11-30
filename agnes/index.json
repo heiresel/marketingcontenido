@@ -439,6 +439,28 @@
       "aprobado_en": "2026-11-29T11:46:18-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261129-132651_fancy-rat",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261129-132651_fancy-rat_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261129-132651_fancy-rat_en.mp4",
+      "speciesES": "Rata doméstica",
+      "speciesEN": "Fancy Rat",
+      "category": "Mamifero",
+      "aprobado_en": "2026-11-29T23:26:38-03:00",
+      "estado": "listo",
+      "puntaje": 4
+    },
+    {
+      "id": "20261129-140723_african-bullfrog",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261129-140723_african-bullfrog_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261129-140723_african-bullfrog_en.mp4",
+      "speciesES": "Rana toro africana",
+      "speciesEN": "African Bullfrog",
+      "category": "Anfibio",
+      "aprobado_en": "2026-11-29T23:26:38-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
