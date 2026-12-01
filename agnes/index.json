@@ -483,6 +483,17 @@
       "aprobado_en": "2026-11-30T18:51:40-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261201-163943_blue-tongue-skink",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261201-163943_blue-tongue-skink_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261201-163943_blue-tongue-skink_en.mp4",
+      "speciesES": "Eslizón de lengua azul",
+      "speciesEN": "Blue Tongue Skink",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-01T16:49:15-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
