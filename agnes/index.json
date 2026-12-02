@@ -527,6 +527,17 @@
       "aprobado_en": "2026-12-02T17:06:20-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261202-183623_isopod",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261202-183623_isopod_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261202-183623_isopod_en.mp4",
+      "speciesES": "Isópodo",
+      "speciesEN": "Isopod",
+      "category": "Invertebrado",
+      "aprobado_en": "2026-12-02T18:46:28-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
