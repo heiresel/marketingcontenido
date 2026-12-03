@@ -549,6 +549,17 @@
       "aprobado_en": "2026-12-03T10:27:15-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261203-131334_cockatiel",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261203-131334_cockatiel_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261203-131334_cockatiel_en.mp4",
+      "speciesES": "Ninfa",
+      "speciesEN": "Cockatiel",
+      "category": "Ave",
+      "aprobado_en": "2026-12-03T13:22:28-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
