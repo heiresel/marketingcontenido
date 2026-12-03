@@ -560,6 +560,17 @@
       "aprobado_en": "2026-12-03T13:22:28-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261203-155645_chinchilla",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261203-155645_chinchilla_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261203-155645_chinchilla_en.mp4",
+      "speciesES": "Chinchilla",
+      "speciesEN": "Chinchilla",
+      "category": "Mamifero",
+      "aprobado_en": "2026-12-03T16:05:25-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
