@@ -571,6 +571,17 @@
       "aprobado_en": "2026-12-03T16:05:25-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261204-130059_corn-snake",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261204-130059_corn-snake_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261204-130059_corn-snake_en.mp4",
+      "speciesES": "Serpiente de maíz",
+      "speciesEN": "Corn Snake",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-04T13:10:21-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
