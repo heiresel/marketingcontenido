@@ -582,6 +582,28 @@
       "aprobado_en": "2026-12-04T13:10:21-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261205-153256_fancy-mouse",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261205-153256_fancy-mouse_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261205-153256_fancy-mouse_en.mp4",
+      "speciesES": "Ratón doméstico",
+      "speciesEN": "Fancy Mouse",
+      "category": "Mamifero",
+      "aprobado_en": "2026-12-05T17:39:54-03:00",
+      "estado": "listo",
+      "puntaje": 5
+    },
+    {
+      "id": "20261205-155953_macaw",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261205-155953_macaw_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261205-155953_macaw_en.mp4",
+      "speciesES": "Guacamayo",
+      "speciesEN": "Macaw",
+      "category": "Ave",
+      "aprobado_en": "2026-12-05T17:39:54-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
