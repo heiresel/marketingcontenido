@@ -604,6 +604,17 @@
       "aprobado_en": "2026-12-05T17:39:54-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261206-112431_leopard-gecko",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261206-112431_leopard-gecko_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261206-112431_leopard-gecko_en.mp4",
+      "speciesES": "Gecko leopardo",
+      "speciesEN": "Leopard Gecko",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-06T11:35:33-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
