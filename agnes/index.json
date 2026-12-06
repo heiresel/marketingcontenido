@@ -626,6 +626,17 @@
       "aprobado_en": "2026-12-06T12:29:01-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261206-165627_tiger-salamander",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261206-165627_tiger-salamander_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261206-165627_tiger-salamander_en.mp4",
+      "speciesES": "Salamandra tigre",
+      "speciesEN": "Tiger Salamander",
+      "category": "Anfibio",
+      "aprobado_en": "2026-12-06T18:31:22-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
