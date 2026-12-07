@@ -648,6 +648,17 @@
       "aprobado_en": "2026-12-06T18:34:34-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261207-125250_pacman-frog",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261207-125250_pacman-frog_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261207-125250_pacman-frog_en.mp4",
+      "speciesES": "Rana Pacman",
+      "speciesEN": "Pacman Frog",
+      "category": "Anfibio",
+      "aprobado_en": "2026-12-07T13:03:12-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
