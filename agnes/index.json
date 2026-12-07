@@ -659,6 +659,28 @@
       "aprobado_en": "2026-12-07T13:03:12-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261207-145351_madagascar-hissing-cockroach",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261207-145351_madagascar-hissing-cockroach_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261207-145351_madagascar-hissing-cockroach_en.mp4",
+      "speciesES": "Cucaracha silbadora de Madagascar",
+      "speciesEN": "Madagascar Hissing Cockroach",
+      "category": "Invertebrado",
+      "aprobado_en": "2026-12-07T17:34:02-03:00",
+      "estado": "listo",
+      "puntaje": 4
+    },
+    {
+      "id": "20261207-151847_blue-tongue-skink",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261207-151847_blue-tongue-skink_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261207-151847_blue-tongue-skink_en.mp4",
+      "speciesES": "Eslizón de lengua azul",
+      "speciesEN": "Blue Tongue Skink",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-07T17:34:02-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
