@@ -725,6 +725,17 @@
       "aprobado_en": "2026-12-09T16:30:03-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261209-195348_degu",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261209-195348_degu_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261209-195348_degu_en.mp4",
+      "speciesES": "Degú",
+      "speciesEN": "Degu",
+      "category": "Mamifero",
+      "aprobado_en": "2026-12-09T20:04:52-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
