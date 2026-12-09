@@ -703,6 +703,17 @@
       "aprobado_en": "2026-12-08T21:05:30-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261209-144942_green-cheeked-conure",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261209-144942_green-cheeked-conure_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261209-144942_green-cheeked-conure_en.mp4",
+      "speciesES": "Conuro de mejillas verdes",
+      "speciesEN": "Green-cheeked Conure",
+      "category": "Ave",
+      "aprobado_en": "2026-12-09T15:00:22-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
