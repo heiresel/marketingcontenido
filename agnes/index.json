@@ -747,6 +747,17 @@
       "aprobado_en": "2026-12-10T13:11:21-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261210-144349_crested-gecko",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261210-144349_crested-gecko_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261210-144349_crested-gecko_en.mp4",
+      "speciesES": "Gecko crestado",
+      "speciesEN": "Crested Gecko",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-10T14:52:24-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
