@@ -769,6 +769,17 @@
       "aprobado_en": "2026-12-10T15:31:08-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261211-111425_mongolian-gerbil",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261211-111425_mongolian-gerbil_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261211-111425_mongolian-gerbil_en.mp4",
+      "speciesES": "Jerbo de Mongolia",
+      "speciesEN": "Mongolian Gerbil",
+      "category": "Mamifero",
+      "aprobado_en": "2026-12-11T11:26:13-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
