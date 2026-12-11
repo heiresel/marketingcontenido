@@ -791,6 +791,17 @@
       "aprobado_en": "2026-12-11T13:50:02-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261211-142918_ball-python",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261211-142918_ball-python_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261211-142918_ball-python_en.mp4",
+      "speciesES": "Pitón bola",
+      "speciesEN": "Ball Python",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-11T14:38:29-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
