@@ -824,6 +824,17 @@
       "aprobado_en": "2026-12-12T14:14:59-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261212-144617_panther-chameleon",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261212-144617_panther-chameleon_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261212-144617_panther-chameleon_en.mp4",
+      "speciesES": "Camaleón pantera",
+      "speciesEN": "Panther Chameleon",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-12T14:54:35-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
