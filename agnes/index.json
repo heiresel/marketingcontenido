@@ -835,6 +835,17 @@
       "aprobado_en": "2026-12-12T14:54:35-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261212-180845_savannah-monitor",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261212-180845_savannah-monitor_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261212-180845_savannah-monitor_en.mp4",
+      "speciesES": "Monitor de sabana",
+      "speciesEN": "Savannah Monitor",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-12T18:21:08-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
