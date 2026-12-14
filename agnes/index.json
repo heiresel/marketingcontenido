@@ -868,6 +868,17 @@
       "aprobado_en": "2026-12-14T11:02:57-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261214-110932_boa-constrictor",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261214-110932_boa-constrictor_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261214-110932_boa-constrictor_en.mp4",
+      "speciesES": "Boa constrictor",
+      "speciesEN": "Boa Constrictor",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-14T11:20:17-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
