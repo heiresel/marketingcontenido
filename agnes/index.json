@@ -879,6 +879,17 @@
       "aprobado_en": "2026-12-14T11:20:17-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261214-130028_budgerigar",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261214-130028_budgerigar_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261214-130028_budgerigar_en.mp4",
+      "speciesES": "Periquito australiano",
+      "speciesEN": "Budgerigar",
+      "category": "Ave",
+      "aprobado_en": "2026-12-14T13:12:16-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
