@@ -890,6 +890,17 @@
       "aprobado_en": "2026-12-14T13:12:16-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261215-103615_california-kingsnake",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261215-103615_california-kingsnake_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261215-103615_california-kingsnake_en.mp4",
+      "speciesES": "Serpiente rey de California",
+      "speciesEN": "California Kingsnake",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-15T10:46:26-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
