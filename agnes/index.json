@@ -923,6 +923,17 @@
       "aprobado_en": "2026-12-15T16:18:40-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261216-132610_jumping-spider",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261216-132610_jumping-spider_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261216-132610_jumping-spider_en.mp4",
+      "speciesES": "Araña saltarina",
+      "speciesEN": "Jumping Spider",
+      "category": "Aracnido",
+      "aprobado_en": "2026-12-16T13:35:17-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
