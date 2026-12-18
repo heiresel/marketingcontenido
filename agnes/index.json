@@ -945,6 +945,17 @@
       "aprobado_en": "2026-12-16T20:24:46-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261217-205041_ferret",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261217-205041_ferret_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261217-205041_ferret_en.mp4",
+      "speciesES": "Hurón",
+      "speciesEN": "Ferret",
+      "category": "Mamifero",
+      "aprobado_en": "2026-12-17T21:00:27-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
