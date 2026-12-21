@@ -956,6 +956,17 @@
       "aprobado_en": "2026-12-17T21:00:27-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261221-190938_tokay-gecko",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261221-190938_tokay-gecko_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261221-190938_tokay-gecko_en.mp4",
+      "speciesES": "Gecko tokay",
+      "speciesEN": "Tokay Gecko",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-21T19:21:45-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
