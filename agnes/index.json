@@ -967,6 +967,17 @@
       "aprobado_en": "2026-12-21T19:21:45-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261222-150352_argentine-tegu",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261222-150352_argentine-tegu_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261222-150352_argentine-tegu_en.mp4",
+      "speciesES": "Tegú argentino",
+      "speciesEN": "Argentine Tegu",
+      "category": "Reptil",
+      "aprobado_en": "2026-12-22T15:13:46-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
