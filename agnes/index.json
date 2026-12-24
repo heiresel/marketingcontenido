@@ -1011,6 +1011,17 @@
       "aprobado_en": "2026-12-24T10:33:53-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261224-115955_praying-mantis",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261224-115955_praying-mantis_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261224-115955_praying-mantis_en.mp4",
+      "speciesES": "Mantis religiosa",
+      "speciesEN": "Praying Mantis",
+      "category": "Invertebrado",
+      "aprobado_en": "2026-12-24T12:09:26-03:00",
+      "estado": "listo",
+      "puntaje": 5
     }
   ]
 }
