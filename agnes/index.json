@@ -1022,6 +1022,17 @@
       "aprobado_en": "2026-12-24T12:09:26-03:00",
       "estado": "listo",
       "puntaje": 5
+    },
+    {
+      "id": "20261224-161222_fancy-rat",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261224-161222_fancy-rat_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261224-161222_fancy-rat_en.mp4",
+      "speciesES": "Rata doméstica",
+      "speciesEN": "Fancy Rat",
+      "category": "Mamifero",
+      "aprobado_en": "2026-12-24T16:22:55-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
