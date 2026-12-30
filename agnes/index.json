@@ -1055,6 +1055,17 @@
       "aprobado_en": "2026-12-26T20:25:47-03:00",
       "estado": "listo",
       "puntaje": 4
+    },
+    {
+      "id": "20261229-204604_african-bullfrog",
+      "url_es": "https://heiresel.github.io/marketingcontenido/agnes/20261229-204604_african-bullfrog_es.mp4",
+      "url_en": "https://heiresel.github.io/marketingcontenido/agnes/20261229-204604_african-bullfrog_en.mp4",
+      "speciesES": "Rana toro africana",
+      "speciesEN": "African Bullfrog",
+      "category": "Anfibio",
+      "aprobado_en": "2026-12-29T21:34:21-03:00",
+      "estado": "listo",
+      "puntaje": 4
     }
   ]
 }
